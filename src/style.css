@@ -345,7 +345,7 @@ body.share-mode img{-webkit-user-drag:none;pointer-events:none}
 .sv4 .sv.sv-main{border:3px solid var(--n);box-shadow:0 10px 24px rgba(14,34,56,.1)}
 .sv-vols{display:flex;flex-direction:column;gap:7px;margin:2px 0 10px}
 .sv-vols>div{background:var(--iv);border-radius:8px;padding:7px 11px;display:flex;flex-direction:column;gap:1px}
-.sv-vols>div.rec{background:#FBF4E4;border:1.5px solid var(--g2)}
+.sv-vols>div.best{background:#FBF4E4;border:1.5px solid var(--g2)}
 .sv-vols b{font-size:14.5px;color:var(--n);display:flex;align-items:center;gap:6px}
 .sv-vols b i{font-style:normal;font-size:11px;background:var(--g);color:#fff;padding:1px 6px;border-radius:999px}
 .sv-vols span{font-size:13.5px;color:var(--sub);font-weight:700}
