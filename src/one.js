@@ -22,9 +22,9 @@ const onePage=(d,v)=>`<section class="o1">
 <div><em>주 1회 5분</em><strong>카톡에서 원고 승인</strong><p>의료법 제56조 기준 확인</p></div>
 <div><em>4주마다</em><strong>쓴 글 모두 확인, 보고</strong><p>20편 × AI 3곳 × 1회</p></div>
 <div><em>90회 진단</em><strong>시작 전 · 12주 · 24주</strong><p>질문 10개 × AI 3곳 × 3회</p></div></div></div>
-<div>${o1h(4,'저희가 두 달 안에 확인한 결과입니다','PIUM GEO 자체 블로그와 홈페이지')}
+<div>${o1h(4,'저희가 40여 일 만에 확인한 결과입니다','PIUM GEO 자체 블로그와 홈페이지')}
 <div class="o1g o1g3 o1r">
-<div><small>네이버 AI 브리핑</small><em>498<i>회 누적 인용</i></em><p>글 9편 · 개설 약 20일 동안의 공식 집계</p></div>
+<div><small>네이버 AI 브리핑</small><em>599<i>회 누적 인용</i></em><p>글 11편 · 개설 24일 만의 공식 집계</p></div>
 <div><small>구글 AI 검색 (Gemini 기반)</small><em>21<i>회 출처 노출</i></em><p>홈페이지 8개 페이지 · 최근 30일</p></div>
 <div><small>ChatGPT</small><em>16<i>회 방문 유입</i></em><p>Bing AI 인용 15회 별도 · 최근 30일</p></div></div></div>
 <div>${o1h(5,'운영 견적','워드프레스 구축비(홈페이지+블로그 또는 블로그만) 최초 1회 80만 원 · 부가세 별도 청구 없음')}
@@ -33,7 +33,7 @@ const onePage=(d,v)=>`<section class="o1">
 <tr class="o1b"><td>월 20편 <span>네이버 블로그 10 · 워드프레스 칼럼 10</span><u>추천</u></td><td>200만 원</td><td>600만 원</td><td>1,200만 원</td><td>별도</td></tr>
 <tr><td>월 30편 <span>네이버 블로그 15 · 워드프레스 칼럼 15</span></td><td>300만 원</td><td>900만 원</td><td>1,800만 원</td><td>6개월 면제*</td></tr></tbody></table>
 <div class="o1x"><small>독점 운영</small><p>한 지역에서 같은 진료과는</p><em>단 1곳</em><p>생활권을 정해<br>계약서에 적습니다</p></div></div></div>
-<p class="o1s">AI 3곳은 ChatGPT · Gemini · 네이버 AI 브리핑 · 이용률: 오픈서베이(2026년 7월 조사) · 모두의 AI: 2026.12.15 출시, 예약 사례는 오피니언뉴스 보도<br>실측: 네이버 공식 집계(2026.12.26), 구글 서치콘솔 · GA4 · Bing 집계(2026.12.24) · ChatGPT 방문에는 자체 확인이 포함될 수 있습니다<br>인용 · 노출 · 방문 수는 문의 · 내원 수와 다른 지표이며, 자체 채널의 수치로 개별 병원의 결과를 보장하지 않습니다 · * 블로그만 만들 때 · 정비 요금은 별도 상담</p>
+<p class="o1s">AI 3곳은 ChatGPT · Gemini · 네이버 AI 브리핑 · 이용률: 오픈서베이(2026년 7월 조사) · 모두의 AI: 2026.12.15 출시, 예약 사례는 오피니언뉴스 보도<br>실측: 네이버 공식 집계(2026.12.28), 구글 서치콘솔 · GA4 · Bing 집계(2026.12.24) · ChatGPT 방문에는 자체 확인이 포함될 수 있습니다<br>인용 · 노출 · 방문 수는 문의 · 내원 수와 다른 지표이며, 자체 채널의 수치로 개별 병원의 결과를 보장하지 않습니다 · * 블로그만 만들 때 · 정비 요금은 별도 상담</p>
 <footer class="o1f"><div><p>먼저 <b>무료 진단</b>으로 우리 홈페이지를 AI가 읽을 수 있는지 확인해 보십시오</p><strong>상담 문의 <i>010-2230-8825</i></strong><span>PIUM GEO 김순주 · piumgeo.com</span></div>
 <figure><img src="@QR1@" alt="홈페이지 무료 진단 QR"><figcaption>홈페이지 무료 진단</figcaption></figure><figure><img src="@QR2@" alt="카카오톡 상담 QR"><figcaption>카카오톡 상담</figcaption></figure></footer>
 </section>`;
