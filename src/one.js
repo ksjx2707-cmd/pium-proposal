@@ -1,0 +1,39 @@
+// 1장 요약 (A4 세로). 40쪽 제안서의 숫자나 조건을 고치면 이곳도 함께 고칩니다
+const o1h=(n,h,s='')=>`<div class="o1h"><b>${p2(n)}</b><h2>${h}</h2>${s?`<span>${s}</span>`:''}</div>`;
+const o1ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+const onePage=(d,v)=>`<section class="o1">
+<header class="o1t"><div class="o1k"><span>PIUM GEO · {pt}GEO 마케팅 제안서</span><span>${v.H?v.H+' ':''}원장님 귀중</span></div>
+<h1>ChatGPT와 Gemini에게 {D:을를} 물을 때,<br><i>우리 {D:은는} 나올까요?</i></h1>
+<p>GEO(생성형 AI 검색 최적화)는 AI가 우리 병원을 정확히 읽고, <b>답변의 근거로 인용할 수 있게</b> 만드는 일입니다.</p></header>
+<div>${o1h(1,'AI 답변과 예약, 출발점은 GEO입니다')}
+<div class="o1g o1g3 o1w">
+<div><strong>환자는 AI에게 묻습니다</strong><p>최근 3개월 안에 쓴 사람이<br><b>ChatGPT 58.1%, Gemini 52.2%</b>입니다</p></div>
+<div><strong>AI가 예약까지 맡습니다</strong><p>무료 AI 비서 <b>‘모두의 AI’</b>가 나왔고, 대신<br>전화해 예약한 사례도 보도됐습니다</p></div>
+<div><strong>그래서 GEO가 먼저입니다</strong><p>답변에 우리 이름이 없으면<br><b>예약 차례도 오기 어렵습니다</b></p></div></div>
+<div class="o1q"><b>환자가<br>묻는 말</b><p>“{R}에서 {k} 잘하는 {D} 추천해줘”</p><p>“${d.q[1]}”</p><p>“${d.q[5]}”</p><p>“{R}에서 {tm}에 {k} 되는 {D} 예약해줘”</p></div></div>
+<div>${o1h(2,'PIUM GEO가 이렇게 합니다','글보다 먼저, 병원 정보와 홈페이지를 바로잡습니다')}
+<div class="o1g o1g3 o1c">
+<div><small>먼저 1 · 별도 요금</small><strong>로컬 채널 정비</strong>${o1ul(['구글·네이버·카카오·티맵·Bing 통일','휴진일 · 야간 · 주말 진료 표시 정리','심평원에 신고하실 내용 정리'])}</div>
+<div><small>먼저 2 · 별도 요금</small><strong>홈페이지 정비 또는 제작</strong>${o1ul(['진료시간 · 의료진을 글자로','고쳐 쓸 때: 수정 요청서 제공','새로 만들 때: 기본 5페이지 제작'])}</div>
+<div><small>그 다음 · 월 10 · 20 · 30편</small><strong>두 개의 블로그 운영</strong>${o1ul(['<b>네이버</b>: 통합검색·AI 브리핑','<b>워드프레스</b>: ChatGPT·Gemini·Bing','모두 병원 명의, 글은 병원 자산'])}</div></div></div>
+<div>${o1h(3,'운영하면 이렇게 받으십니다','첫 발행일부터 6개월 · 월 20편 기준')}
+<div class="o1g o1g4 o1c o1n">
+<div><em>120편</em><strong>6개월 뒤 남는 공식 글</strong><p>네이버 60 · 워드프레스 60</p></div>
+<div><em>주 1회 5분</em><strong>카톡에서 원고 승인</strong><p>의료법 제56조 기준 확인</p></div>
+<div><em>4주마다</em><strong>쓴 글 모두 확인, 보고</strong><p>20편 × AI 3곳 × 1회</p></div>
+<div><em>90회 진단</em><strong>시작 전 · 12주 · 24주</strong><p>질문 10개 × AI 3곳 × 3회</p></div></div></div>
+<div>${o1h(4,'저희가 두 달 안에 확인한 결과입니다','PIUM GEO 자체 블로그와 홈페이지')}
+<div class="o1g o1g3 o1r">
+<div><small>네이버 AI 브리핑</small><em>498<i>회 누적 인용</i></em><p>글 9편 · 개설 약 20일 동안의 공식 집계</p></div>
+<div><small>구글 AI 검색 (Gemini 기반)</small><em>21<i>회 출처 노출</i></em><p>홈페이지 8개 페이지 · 최근 30일</p></div>
+<div><small>ChatGPT</small><em>16<i>회 방문 유입</i></em><p>Bing AI 인용 15회 별도 · 최근 30일</p></div></div></div>
+<div>${o1h(5,'운영 견적','워드프레스 구축비(홈페이지+블로그 또는 블로그만) 최초 1회 80만 원 · 부가세 별도 청구 없음')}
+<div class="o1p"><table><thead><tr><th>발행 편수</th><th>월 비용</th><th>3개월</th><th>6개월</th><th>구축비</th></tr></thead><tbody>
+<tr><td>월 10편 <span>네이버 5 · 워드프레스 5</span></td><td>100만 원</td><td>300만 원</td><td>600만 원</td><td>별도</td></tr>
+<tr class="o1b"><td>월 20편 <span>네이버 10 · 워드프레스 10</span><u>추천</u></td><td>200만 원</td><td>600만 원</td><td>1,200만 원</td><td>별도</td></tr>
+<tr><td>월 30편 <span>네이버 15 · 워드프레스 15</span></td><td>300만 원</td><td>900만 원</td><td>1,800만 원</td><td>6개월 면제*</td></tr></tbody></table>
+<div class="o1x"><small>독점 운영</small><p>한 지역에서 같은 진료과는</p><em>단 1곳</em><p>생활권을 정해<br>계약서에 적습니다</p></div></div></div>
+<p class="o1s">AI 3곳은 ChatGPT · Gemini · 네이버 AI 브리핑 · 이용률: 오픈서베이(2026년 7월 조사) · 모두의 AI: 2026.12.15 출시, 예약 사례는 오피니언뉴스 보도<br>실측: 네이버 공식 집계(2026.12.26), 구글 서치콘솔 · GA4 · Bing 집계(2026.12.24) · ChatGPT 방문에는 자체 확인이 포함될 수 있습니다<br>인용 · 노출 · 방문 수는 문의 · 내원 수와 다른 지표이며, 자체 채널의 수치로 개별 병원의 결과를 보장하지 않습니다 · * 블로그만 만들 때 · 정비 요금은 별도 상담</p>
+<footer class="o1f"><div><p>먼저 <b>무료 진단</b>으로 우리 홈페이지를 AI가 읽을 수 있는지 확인해 보십시오</p><strong>상담 문의 <i>010-2230-8825</i></strong><span>PIUM GEO 김순주 · piumgeo.com</span></div>
+<figure><img src="@QR1@" alt="홈페이지 무료 진단 QR"><figcaption>홈페이지 무료 진단</figcaption></figure><figure><img src="@QR2@" alt="카카오톡 상담 QR"><figcaption>카카오톡 상담</figcaption></figure></footer>
+</section>`;
