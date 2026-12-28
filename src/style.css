@@ -1,5 +1,5 @@
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--n:#0e1a3a;--g:#96752c;--g2:#d9bd84;--sub:#434a62;--mut:#6b7185;--line:#dcdfe6;--iv:#f7f5f0;--be:#f3ead6;--pk:#f7e6ea}
+:root{--n:#0E2238;--g:#A88445;--g2:#C5A253;--sub:#434a62;--mut:#6b7185;--line:#dcdfe6;--iv:#f7f5f0;--be:#f3ead6;--pk:#f7e6ea}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{font-family:'PG','Noto Sans KR',sans-serif;background:#d9dbe1;color:var(--n);word-break:keep-all;overflow-wrap:break-word}
 #deck{width:1440px;margin:0 auto}
