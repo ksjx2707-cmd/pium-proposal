@@ -59,7 +59,7 @@ P('GEO를 하려면','AI 답변에 나오려면, <i>네 가지를 갖춰야</i> 
 <div class="end">1~3은 AI가 <i>우리 {D:을를} 알아보게</i> 하고, 4는 <i>답변의 근거</i>가 됩니다</div>
 <div class="src">화면은 이해를 돕기 위한 가상 예시입니다</div>`),
 
-P('AI 답변과 예약의 구조','AI 답변과 예약, 그 <i>1층은 GEO</i>입니다',`<div class="fl"><div class="a"><b>3층 · 클릭과 예약</b><span>홈페이지 · AI 비서 · 전화</span></div><div class="m"><b>2층 · 추천</b><span>{SVC} 답변에 이름이 오름</span></div><div class="z"><b>1층 · GEO</b><span>환자 질문에 답하는 공식 글 · 모든 채널에서 같은 병원 정보<br>AI가 읽을 수 있는 홈페이지 · <strong class="fl-hi">PIUM GEO가 만드는 블로그 콘텐츠 · 칼럼</strong> (의료진·근거 포함)</span></div></div>
+P('AI 답변과 예약의 구조','AI 답변과 예약, 그 <i>1층은 GEO</i>입니다',`<div class="fl"><div class="a"><b>3층 · 클릭과 예약</b><span>홈페이지 · AI 비서 · 전화</span></div><div class="m"><b>2층 · 추천</b><span>{SVC} 답변에 이름이 오름</span></div><div class="z"><b>1층 · GEO</b><span>환자 질문에 답하는 공식 글 · 모든 채널에서 같은 병원 정보<br><u class="fl-ul">AI가 읽을 수 있는 홈페이지</u> · <strong class="fl-hi">PIUM GEO가 만드는 블로그 콘텐츠 · 칼럼</strong> (의료진·근거 포함)</span></div></div>
 <div class="end">1층이 비어 있으면, <i>AI의 답변에도 예약에도</i> 우리 {D:이가} 오르기 어렵습니다</div>`,'dk'),
 
 P('같은 AI 예약, 다른 결과','예약 도구만 들인 {D}, <i>GEO부터 갖춘 {D}</i>',`<table class="lt cmp sym wtb"><tr><th>환자가 거치는 순간</th><th>예약 도구만 있을 때</th><th class="o">GEO 위에 예약이 있을 때</th></tr>
