@@ -25,7 +25,7 @@ const onePage=(d,v)=>`<section class="o1">
 <div>${o1h(4,'저희가 40여 일 만에 확인한 결과입니다','PIUM GEO 자체 블로그와 홈페이지')}
 <div class="o1g o1g3 o1r">
 <div><small>네이버 AI 브리핑</small><em>599<i>회 누적 인용</i></em><p>글 11편 · 개설 24일 동안의 공식 집계</p></div>
-<div><small>구글 AI 검색 (Gemini 기반)</small><em>27<i>회 출처 노출</i></em><p>홈페이지 9개 페이지 · 최근 2개월 누적</p></div>
+<div><small>구글 AI 검색 (Gemini 기반)</small><em>27<i>회 출처 노출</i></em><p>홈페이지 9개 페이지 · 첫 글 후 44일 누적</p></div>
 <div><small>ChatGPT</small><em>25<i>회 방문 유입</i></em><p>Bing AI 인용 15회 별도 · 최근 30일</p></div></div></div>
 <div>${o1h(5,'운영 견적','워드프레스 구축비(홈페이지+블로그 또는 블로그만) 최초 1회 80만 원 · 부가세 별도 청구 없음')}
 <div class="o1p"><table><thead><tr><th>발행 편수</th><th>월 비용</th><th>3개월</th><th>6개월</th><th>구축비</th></tr></thead><tbody>
