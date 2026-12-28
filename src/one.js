@@ -33,7 +33,7 @@ const onePage=(d,v)=>`<section class="o1">
 <tr class="o1b"><td>DELUXE · 월 30편 <span>네이버 블로그 15 · WP 칼럼 15</span><u>추천</u></td><td>300만 원</td><td>900만 원</td><td>1,800만 원</td><td>6개월 면제*</td></tr>
 <tr><td>PREMIUM · 월 40편 <span>네이버 블로그 20 · WP 칼럼 20</span></td><td>400만 원</td><td>1,200만 원</td><td>2,400만 원</td><td>6개월 면제*</td></tr></tbody></table>
 <div class="o1x"><small>독점 운영</small><p>한 지역에서 같은 진료과는</p><em>단 1곳</em><p>생활권을 정해<br>계약서에 적습니다</p></div></div></div>
-<p class="o1s">AI 3곳은 ChatGPT · Gemini · 네이버 AI 브리핑 · 이용률: 오픈서베이(2026년 7월 조사) · 모두의 AI: 2026.12.15 출시, 예약 사례는 오피니언뉴스 보도<br>실측: 네이버 · 구글 서치콘솔 · GA4 집계(2026.12.28), Bing 집계(2026.12.24) · ChatGPT 방문에는 자체 확인이 포함될 수 있습니다<br>인용 · 노출 · 방문 수는 문의 · 내원 수와 다른 지표이며, 자체 채널의 수치로 개별 병원의 결과를 보장하지 않습니다 · * 블로그만 만들 때 · 정비 요금은 별도 상담</p>
+<p class="o1s">AI 3곳은 ChatGPT · Gemini · 네이버 AI 브리핑 · 이용률: 오픈서베이(2026년 7월 조사) · 모두의 AI: 2026.12.15 출시, 예약 사례는 오피니언뉴스 보도<br>실측: 네이버 · 구글 서치콘솔 · GA4 집계(2026.12.28), Bing 집계(2026.12.24) · ChatGPT 방문에는 자체 확인이 포함될 수 있습니다<br>인용 · 노출 · 방문 수는 문의 · 내원 수와 다른 지표이며, 자체 채널의 수치로 개별 병원의 결과를 보장하지 않습니다 · * WP 블로그 구축(80만 원) 기준 · 맞춤형 홈페이지 · AI 예약 점검은 별도 상담</p>
 <footer class="o1f"><div><p>먼저 <b>무료 진단</b>으로 우리 홈페이지를 AI가 읽을 수 있는지 확인해 보십시오</p><strong>상담 문의 <i>010-2230-8825</i></strong><span>PIUM GEO 김순주 · piumgeo.com</span></div>
 <figure><img src="@QR1@" alt="홈페이지 무료 진단 QR"><figcaption>홈페이지 무료 진단</figcaption></figure><figure><img src="@QR2@" alt="카카오톡 상담 QR"><figcaption>카카오톡 상담</figcaption></figure></footer>
 </section>`;
