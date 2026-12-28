@@ -29,9 +29,9 @@ const onePage=(d,v)=>`<section class="o1">
 <div><small>ChatGPT</small><em>16<i>회 방문 유입</i></em><p>Bing AI 인용 15회 별도 · 최근 30일</p></div></div></div>
 <div>${o1h(5,'운영 견적','워드프레스 구축비(홈페이지+블로그 또는 블로그만) 최초 1회 80만 원 · 부가세 별도 청구 없음')}
 <div class="o1p"><table><thead><tr><th>발행 편수</th><th>월 비용</th><th>3개월</th><th>6개월</th><th>구축비</th></tr></thead><tbody>
-<tr><td>월 10편 <span>네이버 5 · 워드프레스 5</span></td><td>100만 원</td><td>300만 원</td><td>600만 원</td><td>별도</td></tr>
-<tr class="o1b"><td>월 20편 <span>네이버 10 · 워드프레스 10</span><u>추천</u></td><td>200만 원</td><td>600만 원</td><td>1,200만 원</td><td>별도</td></tr>
-<tr><td>월 30편 <span>네이버 15 · 워드프레스 15</span></td><td>300만 원</td><td>900만 원</td><td>1,800만 원</td><td>6개월 면제*</td></tr></tbody></table>
+<tr><td>월 10편 <span>네이버 블로그 5 · 워드프레스 칼럼 5</span></td><td>100만 원</td><td>300만 원</td><td>600만 원</td><td>별도</td></tr>
+<tr class="o1b"><td>월 20편 <span>네이버 블로그 10 · 워드프레스 칼럼 10</span><u>추천</u></td><td>200만 원</td><td>600만 원</td><td>1,200만 원</td><td>별도</td></tr>
+<tr><td>월 30편 <span>네이버 블로그 15 · 워드프레스 칼럼 15</span></td><td>300만 원</td><td>900만 원</td><td>1,800만 원</td><td>6개월 면제*</td></tr></tbody></table>
 <div class="o1x"><small>독점 운영</small><p>한 지역에서 같은 진료과는</p><em>단 1곳</em><p>생활권을 정해<br>계약서에 적습니다</p></div></div></div>
 <p class="o1s">AI 3곳은 ChatGPT · Gemini · 네이버 AI 브리핑 · 이용률: 오픈서베이(2026년 7월 조사) · 모두의 AI: 2026.12.15 출시, 예약 사례는 오피니언뉴스 보도<br>실측: 네이버 공식 집계(2026.12.26), 구글 서치콘솔 · GA4 · Bing 집계(2026.12.24) · ChatGPT 방문에는 자체 확인이 포함될 수 있습니다<br>인용 · 노출 · 방문 수는 문의 · 내원 수와 다른 지표이며, 자체 채널의 수치로 개별 병원의 결과를 보장하지 않습니다 · * 블로그만 만들 때 · 정비 요금은 별도 상담</p>
 <footer class="o1f"><div><p>먼저 <b>무료 진단</b>으로 우리 홈페이지를 AI가 읽을 수 있는지 확인해 보십시오</p><strong>상담 문의 <i>010-2230-8825</i></strong><span>PIUM GEO 김순주 · piumgeo.com</span></div>
