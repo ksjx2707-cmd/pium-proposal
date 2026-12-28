@@ -15,7 +15,7 @@ const onePage=(d,v)=>`<section class="o1">
 <div class="o1g o1g3 o1c">
 <div><small>먼저 1 · 별도 요금</small><strong>로컬 채널 정비</strong>${o1ul(['구글·네이버·카카오·티맵·Bing 통일','휴진일 · 야간 · 주말 진료 표시 정리','심평원에 신고하실 내용 정리'])}</div>
 <div><small>먼저 2 · 별도 요금</small><strong>홈페이지 정비 또는 제작</strong>${o1ul(['진료시간 · 의료진을 글자로','고쳐 쓸 때: 수정 요청서 제공','새로 만들 때: 기본 5페이지 제작'])}</div>
-<div><small>그 다음 · 월 10 · 20 · 30편</small><strong>두 개의 블로그 운영</strong>${o1ul(['<b>네이버</b>: 통합검색·AI 브리핑','<b>워드프레스</b>: ChatGPT·Gemini·Bing','모두 병원 명의, 글은 병원 자산'])}</div></div></div>
+<div><small>그 다음 · 월 10 · 20 · 30편</small><strong>블로그 콘텐츠 · 칼럼 운영</strong>${o1ul(['<b>네이버</b>: 통합검색·AI 브리핑','<b>워드프레스</b>: ChatGPT·Gemini·Bing','블로그 콘텐츠·칼럼 선택 · 병원 자산'])}</div></div></div>
 <div>${o1h(3,'운영하면 이렇게 받으십니다','첫 발행일부터 6개월 · 월 20편 기준')}
 <div class="o1g o1g4 o1c o1n">
 <div><em>120편</em><strong>6개월 뒤 남는 공식 글</strong><p>네이버 60 · 워드프레스 60</p></div>
