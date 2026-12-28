@@ -40,3 +40,4 @@
 - 2026-12-28 v64: 상단 입력 막대에 '사전 확인 소견' 선택 입력 칸 추가 및 1쪽 표지 하단 한 줄 박스 표시 (index.html, src/app.js, src/pages.js, src/style.css)
 - 2026-12-28 v64+: '사전 확인 소견' 박스를 41쪽(시작하는 방법)에도 동일 연동 (src/pages.js, src/style.css, index.html)
 - 2026-12-28 v65: 공유 링크 복사 버튼, 공유 모드(?share=1), 검색 차단(noindex/robots.txt), 인터넷 열람 시 4자리 비밀번호 게이트 추가 (index.html, src/app.js, src/style.css)
+- 2026-12-28 v66: 공유 링크 뒷부분이 한글 병원명 그대로 표시되도록 수정 (src/app.js)
