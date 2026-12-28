@@ -41,3 +41,4 @@
 - 2026-12-28 v64+: '사전 확인 소견' 박스를 41쪽(시작하는 방법)에도 동일 연동 (src/pages.js, src/style.css, index.html)
 - 2026-12-28 v65: 공유 링크 복사 버튼, 공유 모드(?share=1), 검색 차단(noindex/robots.txt), 인터넷 열람 시 4자리 비밀번호 게이트 추가 (index.html, src/app.js, src/style.css)
 - 2026-12-28 v66: 공유 링크 뒷부분이 한글 병원명 그대로 표시되도록 수정 (src/app.js)
+- 2026-12-28 v67: 12쪽 배경색 제거(흰 배경 인쇄 최적화) 및 3단 사각 박스 유지 (src/style.css)

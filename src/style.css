@@ -304,3 +304,15 @@ body.locked #bar,body.locked #deck{display:none!important}
 #gok{height:48px;padding:0 22px;border:0;border-radius:10px;background:#0E2238;color:#fff;font:700 15px PG,sans-serif;cursor:pointer;white-space:nowrap}
 #gok:hover{background:#183656}
 #gerr{min-height:20px;margin-top:12px;font-size:13px;font-weight:700;color:#c0394d}
+
+/* 12쪽 인쇄 최적화: 흰 배경 + 3단 사각 박스 유지 */
+.s.dk{background:#fff;color:#0E2238}
+.s.dk .k{color:#A88445}
+.s.dk h2{color:#0E2238}
+.s.dk h2 i,.s.dk .end i{color:#A88445}
+.s.dk .end{color:#0E2238}
+.s.dk .f{border-color:var(--line);color:#6b7185}
+.s.dk .f b{color:#0E2238}
+.s.dk .fl .a{background:#0E2238;color:#fff}
+.s.dk .fl .m{background:#233B57;color:#fff}
+.s.dk .fl .z{background:#D9BD84;color:#0E2238}
