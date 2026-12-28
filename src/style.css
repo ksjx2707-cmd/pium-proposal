@@ -319,4 +319,4 @@ body.locked #bar,body.locked #deck{display:none!important}
 .fl .z .fl-hi{font-weight:900;background:#0E2238;color:#fff;padding:2px 10px;border-radius:6px}
 .pl .sp{white-space:normal;line-height:1.42;font-size:15.5px}
 .fl .z .fl-ul{text-decoration:none;font-weight:800;border-bottom:3px solid #0E2238;padding-bottom:1px}
-.spd figure img{width:136px;height:auto}
+.spd figure img{zoom:1;width:138px;height:auto}
