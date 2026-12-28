@@ -12,10 +12,11 @@ const onePage=(d,v)=>`<section class="o1">
 <div><strong>그래서 GEO가 먼저입니다</strong><p>답변에 우리 이름이 없으면<br><b>예약 차례도 오기 어렵습니다</b></p></div></div>
 <div class="o1q"><b>환자가<br>묻는 말</b><p>“{R}에서 {k} 잘하는 {D} 추천해줘”</p><p>“${d.q[1]}”</p><p>“${d.q[5]}”</p><p>“{R}에서 {tm}에 {k} 되는 {D} 예약해줘”</p></div></div>
 <div>${o1h(2,'PIUM GEO가 이렇게 합니다','글보다 먼저, 병원 정보와 홈페이지를 바로잡습니다')}
-<div class="o1g o1g3 o1c">
-<div><small>먼저 1 · 50만 원 (1회)</small><strong>로컬 채널 8곳 정비</strong>${o1ul(['구글·네이버·카카오·티맵·Bing 통일','휴진일 · 야간 · 주말 진료 표시 정리','심평원에 신고하실 내용 정리'])}</div>
-<div><small>먼저 2 · 50만 · 80만 원</small><strong>홈페이지 정비 또는 제작</strong>${o1ul(['진료시간 · 의료진을 글자로','고쳐 쓸 때: 16항목 진단·수정 (50만)','새로 만들 때: 기본 5페이지 (80만)'])}</div>
-<div><small>그 다음 · 월 20 · 30 · 40편</small><strong>블로그 콘텐츠 · 칼럼 운영</strong>${o1ul(['<b>네이버</b>: 통합검색·AI 브리핑','<b>워드프레스</b>: ChatGPT·Gemini·Bing','블로그 콘텐츠·칼럼 선택 · 병원 자산'])}</div></div></div>
+<div class="o1g o1g4 o1c">
+<div><small>먼저 1 · 50만 원</small><strong>로컬 채널 8곳 정비</strong>${o1ul(['8개 지도·포털 대조 통일','휴진일·야간·심평원 정리'])}</div>
+<div><small>먼저 2 · 50만 원</small><strong>홈페이지 기술 정비</strong>${o1ul(['16항목 진단·A4 진단서','의료진·시간 이미지→글자'])}</div>
+<div><small>구축 택1 · 80만 원</small><strong>홈페이지·WP 구축</strong>${o1ul(['<b>① 홈피+블로그</b>: 기본 5p','<b>② WP 블로그만</b>: 독립형'])}</div>
+<div><small>월 운영 · 편수 선택</small><strong>블로그·칼럼 운영</strong>${o1ul(['20편: 네이버10·WP10','30편(추천): 15·15 / 40편: 20·20'])}</div></div></div>
 <div>${o1h(3,'운영하면 이렇게 받으십니다','첫 발행일부터 6개월 · 월 20편 기준')}
 <div class="o1g o1g4 o1c o1n">
 <div><em>120편</em><strong>6개월 뒤 남는 공식 글</strong><p>네이버 60 · 워드프레스 60</p></div>

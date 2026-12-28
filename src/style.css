@@ -327,3 +327,26 @@ body.share-mode img{-webkit-user-drag:none;pointer-events:none}
 @media print{body.share-mode #deck{display:none!important}body.share-mode::after{content:'본 제안서는 보안상 인쇄 및 복사가 제한되어 있습니다. · PIUM GEO';display:block;padding:120px 40px;text-align:center;font:700 22px PG,sans-serif;color:#0E2238}}
 .s[data-wm]::after,.o1[data-wm]::after{content:attr(data-wm);position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-24deg);font:900 58px PG,sans-serif;color:#0E2238;opacity:.085;white-space:nowrap;pointer-events:none;z-index:5;letter-spacing:.06em}
 .o1[data-wm]::after{font-size:38px}
+
+/* 17쪽 4박스 구성 (로컬정비 / 기술정비 / 홈피·WP구축 분리 / 월 운영 편수별 표시) */
+.sv4{gap:16px!important}
+.sv4 .sv{padding:20px 20px 18px;display:flex;flex-direction:column;gap:0}
+.sv4 .sv .ic{width:40px;height:40px;top:16px;right:16px}
+.sv4 .sv small{font-size:15px!important;color:var(--g);font-weight:800;margin-bottom:4px}
+.sv4 .sv h3{font-size:21px;line-height:1.3;margin:0 0 8px;color:var(--n)}
+.sv4 .sv .sv-lead{font-size:15px;font-weight:700;color:var(--g);margin:0 0 10px}
+.sv4 .sv ul{margin:0;padding:0;list-style:none}
+.sv4 .sv li{font-size:15px;line-height:1.45;padding:7px 0;border-top:1px solid var(--line);color:var(--sub);word-break:keep-all}
+.sv4 .sv .tag{margin-top:auto;align-self:flex-start;font-size:13.5px;padding:5px 13px}
+.sv-split{display:flex;flex-direction:column;gap:10px;margin:4px 0 12px}
+.sv-split>div{background:var(--iv);border:1px solid #E2D8C3;border-radius:10px;padding:10px 12px}
+.sv-split b{display:block;font-size:15px;color:var(--n);margin-bottom:2px}
+.sv-split span{display:block;font-size:13.5px;line-height:1.4;color:var(--sub);word-break:keep-all}
+.sv4 .sv.sv-main{border:3px solid var(--n);box-shadow:0 10px 24px rgba(14,34,56,.1)}
+.sv-vols{display:flex;flex-direction:column;gap:7px;margin:2px 0 10px}
+.sv-vols>div{background:var(--iv);border-radius:8px;padding:7px 11px;display:flex;flex-direction:column;gap:1px}
+.sv-vols>div.rec{background:#FBF4E4;border:1.5px solid var(--g2)}
+.sv-vols b{font-size:14.5px;color:var(--n);display:flex;align-items:center;gap:6px}
+.sv-vols b i{font-style:normal;font-size:11px;background:var(--g);color:#fff;padding:1px 6px;border-radius:999px}
+.sv-vols span{font-size:13.5px;color:var(--sub);font-weight:700}
+.sv-tip{font-size:13.5px;line-height:1.42;color:var(--n);margin:0 0 10px;word-break:keep-all;background:#FDF6F8;border-left:3px solid #C97183;padding:6px 9px;border-radius:0 6px 6px 0}
