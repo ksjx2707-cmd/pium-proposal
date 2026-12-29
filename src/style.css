@@ -325,7 +325,8 @@ body.locked #bar,body.locked #deck{display:none!important}
 body.share-mode{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 body.share-mode img{-webkit-user-drag:none;pointer-events:none}
 @media print{body.share-mode #deck{display:none!important}body.share-mode::after{content:'본 제안서는 보안상 인쇄 및 복사가 제한되어 있습니다. · PIUM GEO';display:block;padding:120px 40px;text-align:center;font:700 22px PG,sans-serif;color:#0E2238}}
-.s[data-wm]::after,.o1[data-wm]::after{content:attr(data-wm);position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-24deg);font:900 58px PG,sans-serif;color:#0E2238;opacity:.085;white-space:nowrap;pointer-events:none;z-index:5;letter-spacing:.06em}
+.s[data-wm]::after,.o1[data-wm]::after{content:attr(data-wm);position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-24deg);font:700 52px PG,sans-serif;color:#0E2238;opacity:.04;white-space:nowrap;pointer-events:none;z-index:5;letter-spacing:.06em}
+@media print{.s[data-wm]::after,.o1[data-wm]::after{opacity:.028}}
 .o1[data-wm]::after{font-size:38px}
 
 /* 17쪽 4박스 구성 (로컬정비 / 기술정비 / 홈피·WP구축 분리 / 월 운영 편수별 표시) */
