@@ -5,6 +5,10 @@ function josa(w,p){const c=w.trim().slice(-1).charCodeAt(0)-0xAC00;const has=c>=
 const esc=s=>s.replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const st={D:'',H:'',R:'',N:'',V:''};  // V: '1'이면 A4 1장 요약
 const SHARE_BASE='https://ksjx2707-cmd.github.io/pium-proposal/';
+const H_KEY='pg_hospitals_v1';
+const loadH=()=>{try{const a=JSON.parse(localStorage.getItem(H_KEY)||'[]');return Array.isArray(a)?a:[]}catch(e){return[]}};
+const syncHList=()=>{const dl=$('hList');if(!dl)return;dl.innerHTML=loadH().map(x=>`<option value="${esc(x.H)}">${x.D||''}${x.R?' · '+esc(x.R):''}</option>`).join('')};
+const saveH=()=>{if(!st.H||document.body.classList.contains('share-mode'))return;try{const list=loadH().filter(x=>x.H!==st.H);list.unshift({H:st.H,D:st.D,R:st.R,N:st.N,t:Date.now()});localStorage.setItem(H_KEY,JSON.stringify(list.slice(0,200)));syncHList()}catch(e){}};
 function render(){
   const ALL='모든 병원',D=st.D||'병원',key=DEPTS[D]?D:(ALIAS[D]||''),d=DEPTS[key]||GENERIC;
   const v={D:esc(D),H:esc(st.H),R:esc(st.R||'우리 동네'),N:esc(st.N),k:d.k,k2:d.k2,t:d.t,tm:d.tm,g:d.g||d.k+' 안내 글 있음',kw:d.kw||d.k,pt:st.D?esc(D)+' ':'',one:st.D?esc(D):'같은 진료과는',pf:PF[key||D]||'굿닥 등 병원 플랫폼',pl:(PF[key||D]||'굿닥 · 모두닥 · 똑닥').split(' · ').slice(0,3).join(' · '),k2q:st.D?d.k2:'증상을',why:st.D?d.k:'증상',SVC};
@@ -26,18 +30,23 @@ function render(){
 function fit(){const w=document.documentElement.clientWidth;$('deck').style.zoom=Math.min(1,(w-(w<700?0:40))/(st.V?794:1440));$('deck').style.width=(st.V?794:1440)+'px'}
 $('chips').innerHTML=['모든 병원',...Object.keys(DEPTS)].map(x=>`<button type="button">${x}</button>`).join('');
 $('chips').onclick=e=>{if(e.target.tagName==='BUTTON'){st.D=e.target.textContent==='모든 병원'?'':e.target.textContent;$('iD').value=st.D;render()}};
-for(const k of ['D','H','R','N'])$('i'+k).oninput=e=>{st[k]=e.target.value.trim();render()};
+for(const k of ['D','H','R','N'])$('i'+k).oninput=e=>{
+  st[k]=e.target.value.trim();
+  if(k==='H'&&st.H){const hit=loadH().find(x=>x.H===st.H);if(hit){for(const f of ['D','R','N']){if(hit[f]!==undefined){st[f]=hit[f];$('i'+f).value=hit[f]}}}}
+  render();
+};
+for(const k of ['D','H','R','N'])$('i'+k).addEventListener('blur',saveH);
 $('mode').onclick=e=>{if(e.target.tagName==='BUTTON'){st.V=e.target.dataset.v;render();fit();scrollTo(0,0)}};
-$('go').onclick=()=>window.claude&&claude.use?savePdf():window.print();
+$('go').onclick=()=>{saveH();window.claude&&claude.use?savePdf():window.print()};
 const u=new URLSearchParams(location.search);for(const k of ['D','H','R','N','V'])if(u.get(k)){st[k]=u.get(k)}
 for(const k of ['D','H','R','N'])$('i'+k).value=st[k];
-render();fit();addEventListener('resize',fit);
+render();fit();syncHList();addEventListener('resize',fit);
 // 페이지가 새 버전으로 바뀌어도 입력하던 내용을 지킵니다
 const hot=window.claude&&claude.hot;
 if(hot&&hot.snapshot)hot.snapshot(()=>({...st}));
 if(hot&&hot.ready)hot.ready(s=>{if(!s)return;for(const k in st)if(typeof s[k]==='string')st[k]=s[k];for(const k of ['D','H','R','N'])$('i'+k).value=st[k];render();fit()});
 $('clr').onclick=()=>{for(const k of ['D','H','R','N']){st[k]='';$('i'+k).value=''}render()};
-if($('shareBtn'))$('shareBtn').onclick=()=>{const enc=s=>s.replace(/\s+/g,'+').replace(/[^0-9A-Za-z가-힣ㄱ-ㅎㅏ-ㅣ_+-]/g,encodeURIComponent);const p=['share=1'];for(const k of ['D','R','N','V','H'])if(st[k])p.push(`${k}=${enc(st[k])}`);const url=SHARE_BASE+'?'+p.join('&');if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(()=>{$('msg').textContent='공유 링크 복사 완료 (비번 3088): '+url;$('msg').classList.remove('warn')}).catch(()=>prompt('아래 링크를 복사해 주세요 (비밀번호: 3088)',url))}else{prompt('아래 링크를 복사해 주세요 (비밀번호: 3088)',url)}};
+if($('shareBtn'))$('shareBtn').onclick=()=>{saveH();const enc=s=>s.replace(/\s+/g,'+').replace(/[^0-9A-Za-z가-힣ㄱ-ㅎㅏ-ㅣ_+-]/g,encodeURIComponent);const p=['share=1'];for(const k of ['D','R','N','V','H'])if(st[k])p.push(`${k}=${enc(st[k])}`);const url=SHARE_BASE+'?'+p.join('&');if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(()=>{$('msg').textContent='공유 링크 복사 완료 (비번 3088): '+url;$('msg').classList.remove('warn')}).catch(()=>prompt('아래 링크를 복사해 주세요 (비밀번호: 3088)',url))}else{prompt('아래 링크를 복사해 주세요 (비밀번호: 3088)',url)}};
 // 공유 모드(?share=1): 편집 막대 숨김 + 복사·우클릭·인쇄/저장 차단
 if(u.get('share')==='1'){
   document.body.classList.add('share-mode');
