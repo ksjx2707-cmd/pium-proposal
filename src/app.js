@@ -7,8 +7,23 @@ const st={D:'',H:'',R:'',N:'',V:''};  // V: '1'이면 A4 1장 요약
 const SHARE_BASE='https://ksjx2707-cmd.github.io/pium-proposal/';
 const H_KEY='pg_hospitals_v1';
 const loadH=()=>{try{const a=JSON.parse(localStorage.getItem(H_KEY)||'[]');return Array.isArray(a)?a:[]}catch(e){return[]}};
-const syncHList=()=>{const dl=$('hList');if(!dl)return;dl.innerHTML=loadH().map(x=>`<option value="${esc(x.H)}">${x.D||''}${x.R?' · '+esc(x.R):''}</option>`).join('')};
-const saveH=()=>{if(!st.H||document.body.classList.contains('share-mode'))return;try{const list=loadH().filter(x=>x.H!==st.H);list.unshift({H:st.H,D:st.D,R:st.R,N:st.N,t:Date.now()});localStorage.setItem(H_KEY,JSON.stringify(list.slice(0,200)));syncHList()}catch(e){}};
+const syncHList=()=>{};
+const showHDrop=(q='')=>{
+  const d=$('hDrop');if(!d||document.body.classList.contains('share-mode'))return;
+  const list=loadH(),k=q.trim().toLowerCase();
+  const hits=k?list.filter(x=>x.H.toLowerCase().includes(k)):list.slice(0,8);
+  if(!hits.length){d.hidden=true;d.innerHTML='';return}
+  d.innerHTML=hits.slice(0,8).map(x=>`<div class="hd-it" data-h="${esc(x.H)}"><div><b>${esc(x.H)}</b><span>${esc(x.D||'공통')}${x.R?' · '+esc(x.R):''}</span></div><button type="button" class="hd-del" data-del="${esc(x.H)}" title="기록 삭제">×</button></div>`).join('');
+  d.hidden=false;
+};
+const applyH=h=>{
+  const hit=loadH().find(x=>x.H===h);if(!hit)return;
+  st.H=hit.H;$('iH').value=hit.H;
+  for(const f of ['D','R','N']){st[f]=hit[f]||'';$('i'+f).value=st[f]}
+  if($('hDrop'))$('hDrop').hidden=true;
+  render();
+};
+const saveH=()=>{if(!st.H||document.body.classList.contains('share-mode'))return;try{const list=loadH().filter(x=>x.H!==st.H);list.unshift({H:st.H,D:st.D,R:st.R,N:st.N,t:Date.now()});localStorage.setItem(H_KEY,JSON.stringify(list.slice(0,200)))}catch(e){}};
 function render(){
   const ALL='모든 병원',D=st.D||'병원',key=DEPTS[D]?D:(ALIAS[D]||''),d=DEPTS[key]||GENERIC;
   const v={D:esc(D),H:esc(st.H),R:esc(st.R||'우리 동네'),N:esc(st.N),k:d.k,k2:d.k2,t:d.t,tm:d.tm,g:d.g||d.k+' 안내 글 있음',kw:d.kw||d.k,pt:st.D?esc(D)+' ':'',one:st.D?esc(D):'같은 진료과는',pf:PF[key||D]||'굿닥 등 병원 플랫폼',pl:(PF[key||D]||'굿닥 · 모두닥 · 똑닥').split(' · ').slice(0,3).join(' · '),k2q:st.D?d.k2:'증상을',why:st.D?d.k:'증상',SVC};
@@ -32,10 +47,19 @@ $('chips').innerHTML=['모든 병원',...Object.keys(DEPTS)].map(x=>`<button typ
 $('chips').onclick=e=>{if(e.target.tagName==='BUTTON'){st.D=e.target.textContent==='모든 병원'?'':e.target.textContent;$('iD').value=st.D;render()}};
 for(const k of ['D','H','R','N'])$('i'+k).oninput=e=>{
   st[k]=e.target.value.trim();
-  if(k==='H'&&st.H){const hit=loadH().find(x=>x.H===st.H);if(hit){for(const f of ['D','R','N']){if(hit[f]!==undefined){st[f]=hit[f];$('i'+f).value=hit[f]}}}}
+  if(k==='H'){showHDrop(st.H);const hit=loadH().find(x=>x.H===st.H);if(hit){for(const f of ['D','R','N']){if(hit[f]!==undefined){st[f]=hit[f];$('i'+f).value=hit[f]}}}}
   render();
 };
-for(const k of ['D','H','R','N'])$('i'+k).addEventListener('blur',saveH);
+$('iH').addEventListener('focus',()=>showHDrop($('iH').value));
+$('iH').addEventListener('click',()=>showHDrop($('iH').value));
+if($('hDrop'))$('hDrop').addEventListener('mousedown',e=>{
+  const del=e.target.closest('[data-del]');
+  if(del){e.preventDefault();const name=del.dataset.del;localStorage.setItem(H_KEY,JSON.stringify(loadH().filter(x=>x.H!==name)));showHDrop($('iH').value);return}
+  const it=e.target.closest('[data-h]');
+  if(it){e.preventDefault();applyH(it.dataset.h)}
+});
+document.addEventListener('click',e=>{if($('hDrop')&&!e.target.closest('.h-wrap'))$('hDrop').hidden=true});
+for(const k of ['D','H','R','N'])$('i'+k).addEventListener('blur',()=>{saveH();if(k==='H')setTimeout(()=>{if($('hDrop'))$('hDrop').hidden=true},160)});
 $('mode').onclick=e=>{if(e.target.tagName==='BUTTON'){st.V=e.target.dataset.v;render();fit();scrollTo(0,0)}};
 const clearAll=(keepMsg=false)=>{for(const k of ['D','H','R','N']){st[k]='';$('i'+k).value=''}if(location.search&&history.replaceState)history.replaceState(null,'',location.pathname);const prev=keepMsg?$('msg').textContent:'';render();if(keepMsg&&prev)$('msg').textContent=prev};
 $('go').onclick=()=>{saveH();if(window.claude&&claude.use){savePdf()}else{const done=()=>{window.removeEventListener('afterprint',done);clearAll()};window.addEventListener('afterprint',done);window.print()}};
