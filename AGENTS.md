@@ -66,3 +66,4 @@
 - 2026-12-30 v89: 39쪽 플랜 카드 제목을 2단(영문 등급 STANDARD·DELUXE·PREMIUM + 월 20·30·40편)으로 정돈해 어색한 줄바꿈 해소 (src/pages.js, src/style.css)
 - 2026-12-30 v90: 19쪽·39쪽의 '병원이름.com' 표기를 '홈피주소'(홈피주소/insight, blog.홈피주소)로 통일 (src/pages.js)
 - 2026-12-30 v91: CSS/JS 캐시 버스팅(?v=91) 적용 및 입력 칸 autocomplete=off, '비우기' 시 주소창 쿼리까지 초기화하도록 개선 (index.html, src/app.js)
+- 2026-12-30 v92: 39쪽 플랜 카드 제목을 1줄(좌측 영문 등급 + 우측 굵은 월 편수)로 변경해 상단 제목 가림 완전 해소, 새로고침 및 공유 링크 복사·PDF 저장 완료 후 입력 칸 자동 초기화 적용 (index.html, src/app.js, src/style.css)

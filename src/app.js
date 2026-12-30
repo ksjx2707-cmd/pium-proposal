@@ -37,16 +37,19 @@ for(const k of ['D','H','R','N'])$('i'+k).oninput=e=>{
 };
 for(const k of ['D','H','R','N'])$('i'+k).addEventListener('blur',saveH);
 $('mode').onclick=e=>{if(e.target.tagName==='BUTTON'){st.V=e.target.dataset.v;render();fit();scrollTo(0,0)}};
-$('go').onclick=()=>{saveH();window.claude&&claude.use?savePdf():window.print()};
-const u=new URLSearchParams(location.search);for(const k of ['D','H','R','N','V'])if(u.get(k)){st[k]=u.get(k)}
+const clearAll=(keepMsg=false)=>{for(const k of ['D','H','R','N']){st[k]='';$('i'+k).value=''}if(location.search&&history.replaceState)history.replaceState(null,'',location.pathname);const prev=keepMsg?$('msg').textContent:'';render();if(keepMsg&&prev)$('msg').textContent=prev};
+$('go').onclick=()=>{saveH();if(window.claude&&claude.use){savePdf()}else{const done=()=>{window.removeEventListener('afterprint',done);clearAll()};window.addEventListener('afterprint',done);window.print()}};
+const u=new URLSearchParams(location.search);
+const isReload=(performance.getEntriesByType&&performance.getEntriesByType('navigation')[0]&&performance.getEntriesByType('navigation')[0].type==='reload');
+if(isReload&&u.get('share')!=='1'&&location.search&&history.replaceState){history.replaceState(null,'',location.pathname)}else{for(const k of ['D','H','R','N','V'])if(u.get(k)){st[k]=u.get(k)}}
 for(const k of ['D','H','R','N'])$('i'+k).value=st[k];
 render();fit();syncHList();addEventListener('resize',fit);
 // 페이지가 새 버전으로 바뀌어도 입력하던 내용을 지킵니다
 const hot=window.claude&&claude.hot;
 if(hot&&hot.snapshot)hot.snapshot(()=>({...st}));
 if(hot&&hot.ready)hot.ready(s=>{if(!s)return;for(const k in st)if(typeof s[k]==='string')st[k]=s[k];for(const k of ['D','H','R','N'])$('i'+k).value=st[k];render();fit()});
-$('clr').onclick=()=>{for(const k of ['D','H','R','N']){st[k]='';$('i'+k).value=''}if(location.search&&history.replaceState)history.replaceState(null,'',location.pathname);render()};
-if($('shareBtn'))$('shareBtn').onclick=()=>{saveH();const enc=s=>s.replace(/\s+/g,'+').replace(/[^0-9A-Za-z가-힣ㄱ-ㅎㅏ-ㅣ_+-]/g,encodeURIComponent);const p=['share=1'];for(const k of ['D','R','N','V','H'])if(st[k])p.push(`${k}=${enc(st[k])}`);const url=SHARE_BASE+'?'+p.join('&');if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(()=>{$('msg').textContent='공유 링크 복사 완료 (비번 3088): '+url;$('msg').classList.remove('warn')}).catch(()=>prompt('아래 링크를 복사해 주세요 (비밀번호: 3088)',url))}else{prompt('아래 링크를 복사해 주세요 (비밀번호: 3088)',url)}};
+$('clr').onclick=()=>clearAll();
+if($('shareBtn'))$('shareBtn').onclick=()=>{saveH();const enc=s=>s.replace(/\s+/g,'+').replace(/[^0-9A-Za-z가-힣ㄱ-ㅎㅏ-ㅣ_+-]/g,encodeURIComponent);const p=['share=1'];for(const k of ['D','R','N','V','H'])if(st[k])p.push(`${k}=${enc(st[k])}`);const url=SHARE_BASE+'?'+p.join('&');const after=()=>{clearAll(true);$('msg').textContent='공유 링크 복사 완료 (비번 3088 · 입력 칸을 비웠습니다): '+url;$('msg').classList.remove('warn')};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(after).catch(()=>{prompt('아래 링크를 복사해 주세요 (비밀번호: 3088)',url);clearAll()})}else{prompt('아래 링크를 복사해 주세요 (비밀번호: 3088)',url);clearAll()}};
 // 공유 모드(?share=1): 편집 막대 숨김 + 복사·우클릭·인쇄/저장 차단
 if(u.get('share')==='1'){
   document.body.classList.add('share-mode');
