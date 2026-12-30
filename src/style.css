@@ -381,3 +381,5 @@ body.share-mode img{-webkit-user-drag:none;pointer-events:none}
 .un-or-p{text-align:right;padding-left:12px;border-left:1.5px solid #DFCFAF}
 .un-or-p small{display:block;font-size:11.5px;font-weight:800;color:var(--g);margin-bottom:2px;white-space:nowrap}
 .un-or-p b{font-size:21px;font-weight:900;color:var(--n);white-space:nowrap}
+
+.pl h3.pl-t{display:flex;flex-direction:column;gap:2px;margin:0 0 4px}.pl h3.pl-t small{display:block;font-size:12.5px;font-weight:800;letter-spacing:.12em;color:var(--g);line-height:1.2}.pl h3.pl-t b{display:block;font-size:24px;font-weight:900;color:var(--n);line-height:1.2}
