@@ -45,7 +45,7 @@ render();fit();syncHList();addEventListener('resize',fit);
 const hot=window.claude&&claude.hot;
 if(hot&&hot.snapshot)hot.snapshot(()=>({...st}));
 if(hot&&hot.ready)hot.ready(s=>{if(!s)return;for(const k in st)if(typeof s[k]==='string')st[k]=s[k];for(const k of ['D','H','R','N'])$('i'+k).value=st[k];render();fit()});
-$('clr').onclick=()=>{for(const k of ['D','H','R','N']){st[k]='';$('i'+k).value=''}render()};
+$('clr').onclick=()=>{for(const k of ['D','H','R','N']){st[k]='';$('i'+k).value=''}if(location.search&&history.replaceState)history.replaceState(null,'',location.pathname);render()};
 if($('shareBtn'))$('shareBtn').onclick=()=>{saveH();const enc=s=>s.replace(/\s+/g,'+').replace(/[^0-9A-Za-z가-힣ㄱ-ㅎㅏ-ㅣ_+-]/g,encodeURIComponent);const p=['share=1'];for(const k of ['D','R','N','V','H'])if(st[k])p.push(`${k}=${enc(st[k])}`);const url=SHARE_BASE+'?'+p.join('&');if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(()=>{$('msg').textContent='공유 링크 복사 완료 (비번 3088): '+url;$('msg').classList.remove('warn')}).catch(()=>prompt('아래 링크를 복사해 주세요 (비밀번호: 3088)',url))}else{prompt('아래 링크를 복사해 주세요 (비밀번호: 3088)',url)}};
 // 공유 모드(?share=1): 편집 막대 숨김 + 복사·우클릭·인쇄/저장 차단
 if(u.get('share')==='1'){

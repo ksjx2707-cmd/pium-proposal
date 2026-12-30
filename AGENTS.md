@@ -65,3 +65,4 @@
 - 2026-12-29 v88: 종이 인쇄 시 워터마크가 진하게 찍히는 문제 해결 (화면 4%, 인쇄 2.8%, 글씨 크기 52px·굵기 700으로 완화) (src/style.css)
 - 2026-12-30 v89: 39쪽 플랜 카드 제목을 2단(영문 등급 STANDARD·DELUXE·PREMIUM + 월 20·30·40편)으로 정돈해 어색한 줄바꿈 해소 (src/pages.js, src/style.css)
 - 2026-12-30 v90: 19쪽·39쪽의 '병원이름.com' 표기를 '홈피주소'(홈피주소/insight, blog.홈피주소)로 통일 (src/pages.js)
+- 2026-12-30 v91: CSS/JS 캐시 버스팅(?v=91) 적용 및 입력 칸 autocomplete=off, '비우기' 시 주소창 쿼리까지 초기화하도록 개선 (index.html, src/app.js)
