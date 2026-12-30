@@ -13,6 +13,7 @@ def data_uri(path):
 
 
 def read(path):
+    path = path.split("?")[0]
     text = (ROOT / path).read_text(encoding="utf-8")
     if path == "src/fonts.css":
         text = re.sub(r"url\(\.\./(fonts/[^)]+)\)", lambda m: f"url({data_uri(m[1])})", text)
