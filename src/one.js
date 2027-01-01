@@ -15,7 +15,7 @@ const onePage=(d,v)=>`<section class="o1">
 <div class="o1g o1g4 o1c">
 <div><small>먼저 1 · 50만 원</small><strong>로컬 채널 8곳 정비</strong>${o1ul(['8개 지도·포털 대조 통일','휴진일·야간·심평원 정리'])}</div>
 <div><small>먼저 2 · 50만 원</small><strong>홈페이지 기술 정비</strong>${o1ul(['16항목 진단·수정안·재점검','서버·속도 정밀 개선은 개발사 영역'])}</div>
-<div><small>구축 택1 · 60·80·100만</small><strong>홈페이지·WP 구축</strong>${o1ul(['독립형 WP 60만 · 홈피 80만','통합세트 100만 (6개월 80만)'])}</div>
+<div><small>구축 택1 · 60·80·140만</small><strong>홈페이지·WP 구축</strong>${o1ul(['블로그만 60만 · 홈피만 80만','둘 다 140만 (30편↑ 6개월 80만)'])}</div>
 <div><small>월 운영 · 편수 선택</small><strong>블로그·칼럼 운영</strong>${o1ul(['20편: 네이버10·WP10','30편(추천): 15·15 / 40편: 20·20'])}</div></div></div>
 <div>${o1h(3,'운영하면 이렇게 받으십니다','첫 발행일부터 6개월 · 월 20편 기준')}
 <div class="o1g o1g4 o1c o1n">
@@ -28,13 +28,13 @@ const onePage=(d,v)=>`<section class="o1">
 <div><small>네이버 AI 브리핑</small><em>599<i>회 누적 인용</i></em><p>글 11편 · 개설 24일 동안의 공식 집계</p></div>
 <div><small>구글 AI 검색 (Gemini 기반)</small><em>27<i>회 출처 노출</i></em><p>홈페이지 9개 페이지 · 첫 글 후 44일 누적</p></div>
 <div><small>ChatGPT</small><em>25<i>회 방문 유입</i></em><p>Bing AI 인용 15회 별도 · 최근 30일</p></div></div></div>
-<div>${o1h(5,'운영 견적','정비 각 50만 · 독립형 WP 60만 · 홈피 80만 · 통합세트 100만 (1회) · 부가세 없음')}
+<div>${o1h(5,'운영 견적','정비 각 50만 · 블로그 60만 · 홈피 80만 · 둘 다 140만 (1회) · 부가세 없음')}
 <div class="o1p"><table><thead><tr><th>상품 · 편수</th><th>월 비용</th><th>3개월</th><th>6개월</th><th>WP 구축비</th></tr></thead><tbody>
 <tr><td>STANDARD · 월 20편 <span>네이버 블로그 10 · WP 칼럼 10</span></td><td>200만 원</td><td>600만 원</td><td>1,200만 원</td><td>별도</td></tr>
 <tr class="o1b"><td>DELUXE · 월 30편 <span>네이버 블로그 15 · WP 칼럼 15</span><u>추천</u></td><td>300만 원</td><td>900만 원</td><td>1,800만 원</td><td>6개월 면제*</td></tr>
 <tr><td>PREMIUM · 월 40편 <span>네이버 블로그 20 · WP 칼럼 20</span></td><td>400만 원</td><td>1,200만 원</td><td>2,400만 원</td><td>6개월 면제*</td></tr></tbody></table>
 <div class="o1x"><small>독점 운영</small><p>한 지역에서 같은 진료과는</p><em>단 1곳</em><p>생활권을 정해<br>계약서에 적습니다</p></div></div></div>
-<p class="o1s">AI 3곳은 ChatGPT · Gemini · 네이버 AI 브리핑 · 이용률: 오픈서베이(2026년 7월 조사) · 모두의 AI: 2026.12.15 출시, 예약 사례는 오피니언뉴스 보도<br>실측: 네이버 · 구글 서치콘솔 · GA4 집계(2026.12.28), Bing 집계(2026.12.24) · ChatGPT 방문에는 자체 확인이 포함될 수 있습니다<br>인용 · 노출 · 방문 수는 문의 · 내원 수와 다른 지표이며, 자체 채널의 수치로 개별 병원의 결과를 보장하지 않습니다 · * 월 30편↑ 6개월 시 독립형 WP 0원 · 통합세트 80만 원 · 맞춤형 홈페이지 · AI 예약 점검 별도 상담</p>
+<p class="o1s">AI 3곳은 ChatGPT · Gemini · 네이버 AI 브리핑 · 이용률: 오픈서베이(2026년 7월 조사) · 모두의 AI: 2026.12.15 출시, 예약 사례는 오피니언뉴스 보도<br>실측: 네이버 · 구글 서치콘솔 · GA4 집계(2026.12.28), Bing 집계(2026.12.24) · ChatGPT 방문에는 자체 확인이 포함될 수 있습니다<br>인용 · 노출 · 방문 수는 문의 · 내원 수와 다른 지표이며, 자체 채널의 수치로 개별 병원의 결과를 보장하지 않습니다 · * 월 30편↑ 6개월 계약 시 블로그 구축비 면제(블로그만 0원 · 둘 다 80만 원, 중도 해지 조건은 계약서에 따름) · 맞춤형·AI 예약 점검 별도</p>
 <footer class="o1f"><div><p>먼저 <b>무료 진단</b>으로 우리 홈페이지를 AI가 읽을 수 있는지 확인해 보십시오</p><strong>상담 문의 <i>010-2230-8825</i></strong><span>PIUM GEO 김순주 · piumgeo.com</span></div>
 <figure><img src="@QR1@" alt="홈페이지 무료 진단 QR"><figcaption>홈페이지 무료 진단</figcaption></figure><figure><img src="@QR2@" alt="카카오톡 상담 QR"><figcaption>카카오톡 상담</figcaption></figure></footer>
 </section>`;
