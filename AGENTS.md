@@ -68,3 +68,4 @@
 - 2026-12-30 v91: CSS/JS 캐시 버스팅(?v=91) 적용 및 입력 칸 autocomplete=off, '비우기' 시 주소창 쿼리까지 초기화하도록 개선 (index.html, src/app.js)
 - 2026-12-30 v92: 39쪽 플랜 카드 제목을 1줄(좌측 영문 등급 + 우측 굵은 월 편수)로 변경해 상단 제목 가림 완전 해소, 새로고침 및 공유 링크 복사·PDF 저장 완료 후 입력 칸 자동 초기화 적용 (index.html, src/app.js, src/style.css)
 - 2026-12-30 v94: 39쪽 STANDARD·DELUXE·PREMIUM 글자 크기 확대(17px, 월 편수와 1줄 유지) 및 병원명 커스텀 실시간 자동완성 드롭다운(#hDrop, 한글 첫 글자 즉시 표시·개별 삭제 지원) 적용 (index.html, src/app.js, src/style.css)
+- 2027-01-01 v95: 구축비 3단계 정찰가 개편 — 독립형 WP 블로그 60만 원(30편↑ 6개월 0원) / GEO 병원 홈페이지 80만 원 / 홈페이지+블로그 통합 추천 세트 100만 원(30편↑ 6개월 80만 원)을 17쪽·39쪽·1장 요약 전체에 통일 반영 (index.html, src/pages.js, src/one.js, src/style.css)
