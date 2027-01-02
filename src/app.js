@@ -10,8 +10,9 @@ const loadH=()=>{try{const a=JSON.parse(localStorage.getItem(H_KEY)||'[]');retur
 const syncHList=()=>{};
 const showHDrop=(q='')=>{
   const d=$('hDrop');if(!d||document.body.classList.contains('share-mode'))return;
-  const list=loadH(),k=q.trim().toLowerCase();
-  const hits=k?list.filter(x=>x.H.toLowerCase().includes(k)):list.slice(0,8);
+  const k=q.trim().toLowerCase();
+  if(!k){d.hidden=true;d.innerHTML='';return}
+  const hits=loadH().filter(x=>x.H.toLowerCase().startsWith(k));
   if(!hits.length){d.hidden=true;d.innerHTML='';return}
   d.innerHTML=hits.slice(0,8).map(x=>`<div class="hd-it" data-h="${esc(x.H)}"><div><b>${esc(x.H)}</b><span>${esc(x.D||'공통')}${x.R?' · '+esc(x.R):''}</span></div><button type="button" class="hd-del" data-del="${esc(x.H)}" title="기록 삭제">×</button></div>`).join('');
   d.hidden=false;
