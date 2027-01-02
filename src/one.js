@@ -34,7 +34,7 @@ const onePage=(d,v)=>`<section class="o1">
 <div><small>네이버 AI 브리핑</small><em>884<i>회 누적 인용</i></em><p>글 15편 · 개설 29일 동안의 공식 집계</p></div>
 <div><small>구글 AI 검색 (Gemini 기반)</small><em>27<i>회 출처 노출</i></em><p>홈페이지 9개 페이지 · 44일 누적</p></div>
 <div><small>ChatGPT</small><em>25<i>회 방문 유입</i></em><p>Bing AI 인용 15회 별도 · 최근 30일</p></div></div></div>
-<div>${PR?PR.o.sec5():O5}<div class="o1x"><small>독점 운영</small><p>한 지역에서 같은 진료과는</p><em>단 1곳</em><p>생활권을 정해<br>계약서에 적습니다</p></div></div></div>
+<div>${PR?PR.o.sec5():O5}<div class="o1x"><small>독점 운영</small><p>한 지역에서 같은 진료과는</p><em>단 1곳</em><p>생활권을 정해 계약서 명시<br><b>제안 후 7일간 우선 안내</b></p></div></div></div>
 <p class="o1s">AI 3곳은 ChatGPT · Gemini · 네이버 AI 브리핑 · 이용률: 오픈서베이(2026년 7월 조사)<br>실측: 네이버 집계(2027.1.2), 구글 서치콘솔 · GA4 집계(2026.12.28), Bing 집계(2026.12.24) · ChatGPT 방문에는 자체 확인이 포함될 수 있습니다<br>인용 · 노출 · 방문 수는 문의 · 내원 수와 다른 지표이며, 자체 채널의 수치로 개별 병원의 결과를 보장하지 않습니다${PR?PR.o.foot:' · 견적은 견적서로 따로 보내 드립니다'} · 맞춤형·AI 예약 점검 별도</p>
 <footer class="o1f"><div><p>먼저 <b>무료 진단</b>으로 우리 홈페이지를 AI가 읽을 수 있는지 확인해 보십시오</p><strong>상담 문의 <i>010-2230-8825</i></strong><span>PIUM GEO 김순주 · piumgeo.com</span></div>
 <figure><img src="@QR1@" alt="홈페이지 무료 진단 QR"><figcaption>홈페이지 무료 진단</figcaption></figure><figure><img src="@QR2@" alt="카카오톡 상담 QR"><figcaption>카카오톡 상담</figcaption></figure></footer>
