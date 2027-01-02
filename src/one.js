@@ -9,7 +9,7 @@ const O5=`${o1h(5,'운영 구성','병원 속도에 맞춰 고르십시오')}
 `;
 const onePage=(d,v)=>`<section class="o1">
 <header class="o1t"><div class="o1k"><span>PIUM GEO · {pt}GEO 마케팅 제안서</span><span>${v.H?v.H+' ':''}원장님 귀중</span></div>
-<h1>AI가 추천하는 {D}에,<br><i>우리 {D}도 있습니까?</i></h1>
+<h1>{rp}AI가 추천하는 {D}에,<br><i>우리 {D}도 있습니까?</i></h1>
 <p>GEO(생성형 AI 검색 최적화)는 AI가 우리 병원을 정확히 읽고, <b>답변의 근거로 인용할 수 있게</b> 만드는 일입니다.</p></header>
 <div>${o1h(1,'AI가 답하는 시대, 출발점은 GEO입니다')}
 <div class="o1g o1g3 o1w">
