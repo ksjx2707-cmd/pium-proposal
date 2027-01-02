@@ -29,3 +29,10 @@
 .o1f figure{text-align:center}.o1f img{width:70px;height:70px;display:block;margin:0 auto 4px;background:#fff;padding:4px;border-radius:6px}.o1f figcaption{font-size:11.5px}
 #mode{display:flex}#bar #mode button{background:#fff;color:var(--n);border:1.5px solid var(--n);border-radius:0}#bar #mode button:first-child{border-radius:8px 0 0 8px}#bar #mode button:last-child{border-radius:0 8px 8px 0;border-left:0}#bar #mode button[aria-pressed=true]{background:var(--n);color:#fff}
 @media print{.o1{margin:0}}
+
+/* v99: 견적 표와 독점 상자가 종이 오른쪽을 넘지 않게 */
+.o1p{grid-template-columns:minmax(0,1fr) 150px;gap:10px}
+.o1p table{width:100%;min-width:0}
+.o1p th,.o1p td{padding-left:5px;padding-right:5px}
+.o1p td:first-child span{letter-spacing:-.03em}
+.o1x{min-width:0;padding-left:4px;padding-right:4px}

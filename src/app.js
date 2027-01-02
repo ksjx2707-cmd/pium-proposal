@@ -74,7 +74,7 @@ const hot=window.claude&&claude.hot;
 if(hot&&hot.snapshot)hot.snapshot(()=>({...st}));
 if(hot&&hot.ready)hot.ready(s=>{if(!s)return;for(const k in st)if(typeof s[k]==='string')st[k]=s[k];for(const k of ['D','H','R','N'])$('i'+k).value=st[k];render();fit()});
 $('clr').onclick=()=>clearAll();
-if($('shareBtn'))$('shareBtn').onclick=()=>{saveH();const enc=s=>s.replace(/\s+/g,'+').replace(/[^0-9A-Za-z가-힣ㄱ-ㅎㅏ-ㅣ_+-]/g,encodeURIComponent);const p=['share=1'];for(const k of ['D','R','N','V','H'])if(st[k])p.push(`${k}=${enc(st[k])}`);const url=SHARE_BASE+'?'+p.join('&');const after=()=>{clearAll(true);$('msg').textContent='공유 링크 복사 완료 (비번 3088 · 입력 칸을 비웠습니다): '+url;$('msg').classList.remove('warn')};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(after).catch(()=>{prompt('아래 링크를 복사해 주세요 (비밀번호: 3088)',url);clearAll()})}else{prompt('아래 링크를 복사해 주세요 (비밀번호: 3088)',url);clearAll()}};
+if($('shareBtn'))$('shareBtn').onclick=()=>{saveH();const enc=s=>s.replace(/\s+/g,'+').replace(/[^0-9A-Za-z가-힣ㄱ-ㅎㅏ-ㅣ_+-]/g,encodeURIComponent);const p=['share=1'];for(const k of ['D','R','N','V','H'])if(st[k])p.push(`${k}=${enc(st[k])}`);const url=SHARE_BASE+'?'+p.join('&');const after=()=>{clearAll(true);$('msg').textContent='가격을 뺀 소개용 공유 링크를 복사했습니다 (비번 3088 · 입력 칸을 비웠습니다): '+url;$('msg').classList.remove('warn')};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(after).catch(()=>{prompt('아래 링크를 복사해 주세요 (비밀번호: 3088)',url);clearAll()})}else{prompt('아래 링크를 복사해 주세요 (비밀번호: 3088)',url);clearAll()}};
 // 공유 모드(?share=1): 편집 막대 숨김 + 복사·우클릭·인쇄/저장 차단
 if(u.get('share')==='1'){
   document.body.classList.add('share-mode');

@@ -409,3 +409,66 @@ body.share-mode img{-webkit-user-drag:none;pointer-events:none}
 .un-tier u{text-decoration:none;font-size:10.5px;font-weight:800;background:var(--g);color:#fff;padding:1px 6px;border-radius:999px;margin-left:4px;vertical-align:1px}
 .un-tier b{font-size:17px;font-weight:900;color:var(--n);white-space:nowrap}
 .un-tier>div.best b{color:var(--g)}
+
+/* v99: 39쪽 구축비 표(추천 페이지 수·비고), 17쪽 구축 칸 너비 */
+.pr9 .lc{display:flex;flex-direction:column;gap:16px}
+.pr9 .lc>.c{flex:none}
+.pr9 .lc>.dom2{flex:1;padding:20px 22px 12px;display:flex;flex-direction:column;justify-content:center}
+.dom2 h3{font-size:20px;margin:0 0 6px}
+.dom2 p{font-size:16px;line-height:1.5;margin:0;display:flex;justify-content:space-between;gap:8px;white-space:nowrap}
+.dom2 small{font-size:13.5px;color:var(--sub);margin-top:6px}
+.bt{margin-top:16px;padding:14px 22px 10px}
+.bt-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.bt-h h3{font-size:20px;margin:0}
+.bt-h h3 small{font-size:14px;font-weight:400;color:var(--sub)}
+.bt-h span{font-size:15px;font-weight:800;color:#fff;background:var(--g);border-radius:999px;padding:3px 14px;white-space:nowrap}
+.bt table{width:100%;border-collapse:collapse}
+.bt th{font-size:13.5px;font-weight:700;color:var(--sub);text-align:left;padding:4px 8px;border-bottom:1.5px solid var(--n)}
+.bt td{font-size:15.5px;color:var(--n);padding:8px;border-bottom:1px solid #e6e2d8;white-space:nowrap}
+.bt tr:last-child td{border-bottom:0}
+.bt td:first-child{font-weight:800}
+.bt th:last-child,.bt td:last-child{text-align:right}
+.bt td:last-child{font-size:18px;font-weight:900}
+.bt .best td{background:#FBF4E4}
+.bt .best td:last-child{color:var(--g)}
+.bt u{text-decoration:none;font-size:12px;font-weight:800;background:var(--g);color:#fff;padding:2px 8px;border-radius:999px;margin-left:4px}
+.sv>.sv-sp3{width:100%;max-width:none;box-sizing:border-box}
+.pr.pr9{grid-template-columns:370px minmax(0,1fr);gap:20px}
+.pr9 .pl .c{padding-top:12px;padding-bottom:10px}
+.pr9 .lc,.pr9 .bt{margin-bottom:0}
+.pr9 .lc{gap:22px}
+.pr9 .lc .un em{font-size:15px}
+.pr9 .lc>.dom2{padding:22px 22px 10px}
+.dom2 .tag{align-self:flex-start}
+.pr9 .bt{padding:10px 20px 8px;margin-top:14px}
+.pr9 .bt th{background:none;color:var(--sub);padding:3px 8px}
+.pr9 .bt td{padding:5px 8px}
+.s:has(.pr9) .src{margin-top:10px;font-size:13px}
+.pr9 .bt-h h3 small{display:inline;margin-left:6px}
+.pr9 .pl .c{padding-top:10px;padding-bottom:6px}
+.pr9 .pl .c p{padding-top:5px;padding-bottom:5px;line-height:1.3}
+.pr9 .pl .tag.rec{top:-22px}
+.pr9 .pl .v{line-height:1.1}
+.s:has(.pr9) .src{margin-top:8px}
+.s:has(.pr9) h2{margin-bottom:6px}
+
+/* v100: 27쪽 좌우 여백을 다른 쪽과 같게 */
+.s.ent{padding-left:120px;padding-right:120px}
+.ent-stage{grid-template-columns:400px 1fr 400px}
+.ecard{padding-left:20px;padding-right:20px}
+/* v100: 30쪽 분홍 글씨 한 줄 */
+.two .pp{white-space:nowrap}
+/* v100: 17쪽 글자 크게 */
+.sv4 .sv li{font-size:17px;padding:9px 0}
+.sv4 .sv .sv-lead{font-size:16.5px}
+.sv-sp3 b{font-size:16px}
+.sv-sp3 span{font-size:15px}
+.sv-sp3{gap:9px}
+.sv-vols b{font-size:16.5px}
+.sv-vols b i{font-size:12.5px}
+.sv-vols span{font-size:15.5px}
+.sv-tip{font-size:15.5px}
+.sv4 .sv .tag{font-size:14.5px}
+/* v100: 가격 없는 39쪽 */
+.pr9.np .pl .v em{font-size:20px}
+.sv>.sv-vols{width:100%;box-sizing:border-box}
