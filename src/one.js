@@ -9,14 +9,14 @@ const O5=`${o1h(5,'운영 구성','병원 속도에 맞춰 고르십시오')}
 `;
 const onePage=(d,v)=>`<section class="o1">
 <header class="o1t"><div class="o1k"><span>PIUM GEO · {pt}GEO 마케팅 제안서</span><span>${v.H?v.H+' ':''}원장님 귀중</span></div>
-<h1>ChatGPT와 Gemini에게 {D:을를} 물을 때,<br><i>우리 {D:은는} 나올까요?</i></h1>
+<h1>AI가 추천하는 {D}에,<br><i>우리 {D}도 있습니까?</i></h1>
 <p>GEO(생성형 AI 검색 최적화)는 AI가 우리 병원을 정확히 읽고, <b>답변의 근거로 인용할 수 있게</b> 만드는 일입니다.</p></header>
-<div>${o1h(1,'AI 답변과 예약, 출발점은 GEO입니다')}
+<div>${o1h(1,'AI가 답하는 시대, 출발점은 GEO입니다')}
 <div class="o1g o1g3 o1w">
 <div><strong>환자는 AI에게 묻습니다</strong><p>최근 3개월 안에 쓴 사람이<br><b>ChatGPT 58.1%, Gemini 52.2%</b>입니다</p></div>
-<div><strong>AI가 예약까지 맡습니다</strong><p>무료 AI 비서 <b>‘모두의 AI’</b>가 나왔고, 대신<br>전화해 예약한 사례도 보도됐습니다</p></div>
-<div><strong>그래서 GEO가 먼저입니다</strong><p>답변에 우리 이름이 없으면<br><b>예약 차례도 오기 어렵습니다</b></p></div></div>
-<div class="o1q"><b>환자가<br>묻는 말</b><p>“{R}에서 {k} 잘하는 {D} 추천해줘”</p><p>“${d.q[1]}”</p><p>“${d.q[5]}”</p><p>“{R}에서 {tm}에 {k} 되는 {D} 예약해줘”</p></div></div>
+<div><strong>AI는 몇 곳만 골라 답합니다</strong><p>믿을 만한 정보와 글이 쌓인<br><b>몇 곳만 추려</b> 말합니다</p></div>
+<div><strong>그래서 지금 준비해야 합니다</strong><p>꾸준히 인용되기까지<br><b>2개월 이상</b> 걸립니다</p></div></div>
+<div class="o1q"><b>환자가<br>묻는 말</b><p>“{R}에서 {k} 잘하는 {D} 추천해줘”</p><p>“${d.q[1]}”</p><p>“${d.q[5]}”</p><p>“{R}에서 {tm}에 {k} 되는 {D} 어디야?”</p></div></div>
 <div>${o1h(2,'PIUM GEO가 이렇게 합니다','글보다 먼저, 병원 정보와 홈페이지를 바로잡습니다')}
 <div class="o1g o1g4 o1c">
 <div><small>${PR?'먼저 1 · '+PR.o.fix:'먼저 1'}</small><strong>로컬 채널 8곳 정비</strong>${o1ul(['8개 지도·포털 대조 통일','휴진일·야간·심평원 정리'])}</div>
@@ -35,7 +35,7 @@ const onePage=(d,v)=>`<section class="o1">
 <div><small>구글 AI 검색 (Gemini 기반)</small><em>27<i>회 출처 노출</i></em><p>홈페이지 9개 페이지 · 첫 글 후 44일 누적</p></div>
 <div><small>ChatGPT</small><em>25<i>회 방문 유입</i></em><p>Bing AI 인용 15회 별도 · 최근 30일</p></div></div></div>
 <div>${PR?PR.o.sec5():O5}<div class="o1x"><small>독점 운영</small><p>한 지역에서 같은 진료과는</p><em>단 1곳</em><p>생활권을 정해<br>계약서에 적습니다</p></div></div></div>
-<p class="o1s">AI 3곳은 ChatGPT · Gemini · 네이버 AI 브리핑 · 이용률: 오픈서베이(2026년 7월 조사) · 모두의 AI: 2026.12.15 출시, 예약 사례는 오피니언뉴스 보도<br>실측: 네이버 · 구글 서치콘솔 · GA4 집계(2026.12.28), Bing 집계(2026.12.24) · ChatGPT 방문에는 자체 확인이 포함될 수 있습니다<br>인용 · 노출 · 방문 수는 문의 · 내원 수와 다른 지표이며, 자체 채널의 수치로 개별 병원의 결과를 보장하지 않습니다${PR?PR.o.foot:' · 견적은 견적서로 따로 보내 드립니다'} · 맞춤형·AI 예약 점검 별도</p>
+<p class="o1s">AI 3곳은 ChatGPT · Gemini · 네이버 AI 브리핑 · 이용률: 오픈서베이(2026년 7월 조사)<br>실측: 네이버 · 구글 서치콘솔 · GA4 집계(2026.12.28), Bing 집계(2026.12.24) · ChatGPT 방문에는 자체 확인이 포함될 수 있습니다<br>인용 · 노출 · 방문 수는 문의 · 내원 수와 다른 지표이며, 자체 채널의 수치로 개별 병원의 결과를 보장하지 않습니다${PR?PR.o.foot:' · 견적은 견적서로 따로 보내 드립니다'} · 맞춤형·AI 예약 점검 별도</p>
 <footer class="o1f"><div><p>먼저 <b>무료 진단</b>으로 우리 홈페이지를 AI가 읽을 수 있는지 확인해 보십시오</p><strong>상담 문의 <i>010-2230-8825</i></strong><span>PIUM GEO 김순주 · piumgeo.com</span></div>
 <figure><img src="@QR1@" alt="홈페이지 무료 진단 QR"><figcaption>홈페이지 무료 진단</figcaption></figure><figure><img src="@QR2@" alt="카카오톡 상담 QR"><figcaption>카카오톡 상담</figcaption></figure></footer>
 </section>`;
