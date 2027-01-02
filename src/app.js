@@ -27,7 +27,7 @@ const applyH=h=>{
 const saveH=()=>{if(!st.H||document.body.classList.contains('share-mode'))return;try{const list=loadH().filter(x=>x.H!==st.H);list.unshift({H:st.H,D:st.D,R:st.R,N:st.N,t:Date.now()});localStorage.setItem(H_KEY,JSON.stringify(list.slice(0,200)))}catch(e){}};
 function render(){
   const ALL='모든 병원',D=st.D||'병원',key=DEPTS[D]?D:(ALIAS[D]||''),d=DEPTS[key]||GENERIC;
-  const v={D:esc(D),H:esc(st.H),R:esc(st.R||'우리 동네'),rp:st.R?esc(st.R)+'에서 ':'',N:esc(st.N),k:d.k,k2:d.k2,t:d.t,tm:d.tm,g:d.g||d.k+' 안내 글 있음',kw:d.kw||d.k,pt:st.D?esc(D)+' ':'',one:st.D?esc(D):'같은 진료과는',pf:PF[key||D]||'굿닥 등 병원 플랫폼',pl:(PF[key||D]||'굿닥 · 모두닥 · 똑닥').split(' · ').slice(0,3).join(' · '),k2q:st.D?d.k2:'증상을',why:st.D?d.k:'증상',SVC};
+  const v={D:esc(D),H:esc(st.H),R:esc(st.R||'우리 동네'),rp:st.R?esc(st.R)+'에서 ':'',N:esc(st.N),dt:st.H&&!/[?&]share=1/.test(location.search)?(t=>`${t.getFullYear()}년 ${t.getMonth()+1}월 ${t.getDate()}일`)(new Date()):'',k:d.k,k2:d.k2,t:d.t,tm:d.tm,g:d.g||d.k+' 안내 글 있음',kw:d.kw||d.k,pt:st.D?esc(D)+' ':'',one:st.D?esc(D):'같은 진료과는',pf:PF[key||D]||'굿닥 등 병원 플랫폼',pl:(PF[key||D]||'굿닥 · 모두닥 · 똑닥').split(' · ').slice(0,3).join(' · '),k2q:st.D?d.k2:'증상을',why:st.D?d.k:'증상',SVC};
   // '과와': 받침 있으면 '과', 없으면 '와'
   $('deck').innerHTML=(st.V?[onePage(d,v)]:pages(d,v)).map((p,i)=>p.replace(/\{(\w+)(?::(..))?\}/g,(m,a,b)=>v[a]===undefined?m:(b?josa(v[a],b):v[a])).replace('<span>#</span>',`<span>${p2(i+1)}</span>`)).join('');
   document.querySelectorAll('#deck img').forEach(im=>{const m=im.getAttribute('src').match(/^@(\w+)@$/);if(m)im.src=IMG[m[1]]});

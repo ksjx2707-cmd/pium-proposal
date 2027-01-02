@@ -479,3 +479,6 @@ body.share-mode img{-webkit-user-drag:none;pointer-events:none}
 .cv .st2 mark{color:inherit;background:linear-gradient(transparent 62%,#f7e3e8 62%,#f7e3e8 92%,transparent 92%)}
 .cv .gl{font-size:17px;color:var(--mut);margin-top:10px;line-height:1.6}
 .cv:has(.note) .only{top:88px}
+/* v109 제출일 · 사업자 정보 */
+.cv .to .dt{display:block;font-size:17px;font-weight:500;color:var(--mut);margin-top:6px}
+.cv>.biz{position:absolute;right:130px;top:586px;width:330px;text-align:center;font-size:17px;font-weight:600;color:var(--sub)}

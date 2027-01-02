@@ -8,7 +8,7 @@ const O5=`${o1h(5,'운영 구성','병원 속도에 맞춰 고르십시오')}
 <tr><td>PREMIUM · 월 40편</td><td>20편</td><td>20편</td><td>240편</td></tr></tbody></table>
 `;
 const onePage=(d,v)=>`<section class="o1">
-<header class="o1t"><div class="o1k"><span>PIUM GEO · {pt}GEO 마케팅 제안서</span><span>${v.H?v.H+' ':''}원장님 귀중</span></div>
+<header class="o1t"><div class="o1k"><span>PIUM GEO · {pt}GEO 마케팅 제안서</span><span>${v.H?v.H+' ':''}원장님 귀중${v.dt?' · '+v.dt:''}</span></div>
 <h1>{rp}AI가 추천하는 {D}에,<br><i>우리 {D}도 있습니까?</i></h1>
 <p>GEO(생성형 AI 검색 최적화)는 AI가 우리 병원을 정확히 읽고, <b>답변의 근거로 인용할 수 있게</b> 만드는 일입니다.</p></header>
 <div>${o1h(1,'AI가 답하는 시대, 출발점은 GEO입니다')}
@@ -36,6 +36,6 @@ const onePage=(d,v)=>`<section class="o1">
 <div><small>ChatGPT</small><em>25<i>회 방문 유입</i></em><p>Bing AI 인용 15회 별도 · 최근 30일</p></div></div></div>
 <div>${PR?PR.o.sec5():O5}<div class="o1x"><small>독점 운영</small><p>한 지역에서 같은 진료과는</p><em>단 1곳</em><p>생활권을 정해 계약서 명시<br><b>제안 후 7일간 우선 안내</b></p></div></div></div>
 <p class="o1s">AI 3곳은 ChatGPT · Gemini · 네이버 AI 브리핑 · 이용률: 오픈서베이(2026년 7월 조사)<br>실측: 네이버 · GA4 집계(2027.1.2), 구글 서치콘솔 집계(2026.12.31), Bing 집계(2026.12.13) · ChatGPT 방문에는 자체 확인이 포함될 수 있습니다<br>인용 · 노출 · 방문 수는 문의 · 내원 수와 다른 지표이며, 자체 채널의 수치로 개별 병원의 결과를 보장하지 않습니다${PR?PR.o.foot:' · 견적은 견적서로 따로 보내 드립니다'} · 맞춤형·AI 예약 점검 별도</p>
-<footer class="o1f"><div><p>먼저 <b>무료 진단</b>으로 우리 홈페이지를 AI가 읽을 수 있는지 확인해 보십시오</p><strong>상담 문의 <i>010-2230-8825</i></strong><span>PIUM GEO 김순주 · piumgeo.com</span></div>
+<footer class="o1f"><div><p>먼저 <b>무료 진단</b>으로 우리 홈페이지를 AI가 읽을 수 있는지 확인해 보십시오</p><strong>상담 문의 <i>010-2230-8825</i></strong><span>상호 피움(PIUM) · 대표자 김순주 · piumgeo.com</span></div>
 <figure><img src="@QR1@" alt="홈페이지 무료 진단 QR"><figcaption>홈페이지 무료 진단</figcaption></figure><figure><img src="@QR2@" alt="카카오톡 상담 QR"><figcaption>카카오톡 상담</figcaption></figure></footer>
 </section>`;
